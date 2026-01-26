@@ -1,24 +1,24 @@
 # 📈 LSTM High-Frequency Stock Classification Project
 
-A deep learning pipeline for predicting stock equity codes from high-frequency limit order book sequences — featuring multi-layer LSTM with categorical embeddings and Random Forest-based feature selection. The model processes 100-timestep order book snapshots to classify stocks, achieving 70.12% F1-score across multiple equity categories.
+A deep learning pipeline for predicting stock equity codes from high-frequency limit order book sequences — featuring multi-layer LSTM with categorical embeddings and Random Forest feature selection. The model processes 100-timestep order book snapshots, achieving 70.12% F1-score across multiple equity categories.
 
 ## 🎯 Key Features
 
 - **🔄 Multi-Layer LSTM for Sequential Pattern Recognition**
 
-  Implemented multi-layer LSTM architecture that processes 100-timestep order book sequences to capture temporal dependencies in high-frequency trading data. The hierarchical layer structure enables progressive feature abstraction, achieving 70.12% F1-score in multi-class stock classification.
+  Implemented multi-layer LSTM architecture that processes 100-timestep order book sequences to capture temporal dependencies in high-frequency trading data, achieving 70.12% F1-score in multi-class stock classification.
 
 - **🎯 Random Forest Feature Selection**
 
-  Applied tree-based importance ranking to identify the most predictive market signals from engineered features. This automated selection eliminates redundant information while preserving distinguishing characteristics, reducing dimensionality without sacrificing classification performance.
+  Applied tree-based importance ranking to identify the most predictive signals from engineered features. This automated selection eliminates redundant information while preserving distinguishing characteristics, reducing dimensionality without sacrificing performance.
 
 - **🎨 Categorical Embedding for Market Events**
 
-  Integrated learned embeddings to transform discrete market events into continuous vector representations. This approach discovers latent patterns that fixed encoding methods cannot capture, enabling the model to leverage contextual similarities in trading activities.
+  Integrated learned embeddings to transform discrete market events into continuous representations. This approach discovers latent patterns that fixed encoding methods cannot capture, enabling the model to leverage contextual similarities in trading activities.
 
 - **📊 Adaptive Training Pipeline**
 
-  Developed training workflow with adaptive learning rate scheduling and early stopping mechanisms. The pipeline dynamically adjusts optimization based on performance trends, ensuring efficient convergence while maintaining generalization capability.
+  Developed training workflow with adaptive learning rate scheduling and early stopping. The pipeline dynamically adjusts optimization based on performance trends, ensuring efficient convergence while maintaining generalization capability.
 
 
 ## 📁 Project Structure
