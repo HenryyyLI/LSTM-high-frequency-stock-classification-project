@@ -37,7 +37,7 @@ LSTM-high-frequency-stock-classification-project/
 
 ## 🛠 Tech Stack
 
-- **Deep Learning**: PyTorch, torch.nn.LSTM, torch.nn.Embedding
+- **Deep Learning**: PyTorch, LSTM, Embedding
 
 - **Data Processing**: NumPy, Pandas, scikit-learn
 
