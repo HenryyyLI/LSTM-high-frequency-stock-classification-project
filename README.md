@@ -1,12 +1,12 @@
 # 📈 LSTM High-Frequency Stock Classification Project
 
-A deep learning pipeline for predicting stock equity codes from high-frequency limit order book sequences — featuring multi-layer LSTM with categorical embeddings and Random Forest feature selection. The model processes 100-timestep order book snapshots, achieving 70.12% F1-score across multiple equity categories.
+A deep learning pipeline for predicting stock equity codes from high-frequency limit order book sequences — featuring multi-layer LSTM with categorical embeddings and Random Forest feature selection. The model processes 100-timestep order book snapshots for classification, achieving 70.12% F1-score across multiple equity categories.
 
 ## 🎯 Key Features
 
 - **🔄 Multi-Layer LSTM for Sequential Pattern Recognition**
 
-  Implemented multi-layer LSTM architecture that processes 100-timestep order book sequences to capture temporal dependencies in high-frequency trading data, achieving 70.12% F1-score in multi-class stock classification.
+  Implemented multi-layer LSTM architecture that processes 100-timestep order book sequences to capture temporal dependencies in high-frequency trading data. The stacked architecture enables learning of complex sequential patterns, achieving 70.12% F1-score in multi-class stock classification.
 
 - **🎯 Random Forest Feature Selection**
 
